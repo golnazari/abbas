@@ -10,4 +10,4 @@ jobs:
 
     steps:
       - name: Say Hello
-        run: echo "Hello Abbas 👋 GitHub Actions is working"
+        run: echo "Hello Abbas Updated 👋 GitHub Actions is working"
